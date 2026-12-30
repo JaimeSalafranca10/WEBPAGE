@@ -292,7 +292,7 @@ window.SETTO_CATALOG_ITEMS = [
     "label": "Complementos",
     "ref": "EQUIP-001",
     "name": "Copas de cava",
-    "image": "https://lh3.googleusercontent.com/d/1FmDPTRQ7YcU45bP3hzLHuQvYKE7RnGwr",
+    "image": "https://lh3.googleusercontent.com/d/1yU2b2meZ2QzvR_4LUgKfklrIYlKQZnT4",
     "description": "Copas alargadas para cava, perfectas para brindis en bodas y celebraciones."
   },
   {
@@ -300,7 +300,7 @@ window.SETTO_CATALOG_ITEMS = [
     "label": "Complementos",
     "ref": "EQUIP-002",
     "name": "Copas de vino",
-    "image": "https://lh3.googleusercontent.com/d/1nG1pm1FaYdA01tot7gGS--IBam5fiMBY",
+    "image": "https://lh3.googleusercontent.com/d/1w6wdShosWhSvVCGY1jg0yk2E6NSM5WKs",
     "description": "Copas de vino para acompañar comidas, cenas y cócteles con una presentación elegante."
   },
   {
@@ -310,6 +310,14 @@ window.SETTO_CATALOG_ITEMS = [
     "name": "Vasos de sidra",
     "image": "https://lh3.googleusercontent.com/d/1DqUUXTkmTVynzfOPLmfuCoD1UDHacklw",
     "description": "Vasos de sidra, ideales para espichas, fiestas y comidas al aire libre."
+  },
+    {
+    "category": "complementos",
+    "label": "Complementos",
+    "ref": "EQUIP-004",
+    "name": "Manteles para mesas",
+    "image": "https://lh3.googleusercontent.com/d/1fFa8mX6WELUX0ZLWmr4GbaMSQyL2EcRh",
+    "description": "Manteles para mesas, bloncos o negros, ideales para decorar y mejorar la presentación de tu evento."
   },
   {
     "category": "equipamiento",
@@ -340,7 +348,7 @@ window.SETTO_CATALOG_ITEMS = [
     "label": "Sillas",
     "ref": "SIL-15",
     "name": "Taburete plegable",
-    "image": "https://lh3.googleusercontent.com/d/1S20C4J0dC2op6vqWyM1f--sIG9gOYpL-",
+    "image": "https://lh3.googleusercontent.com/d/1gGT0e2LTlqYVbcvSsrk3yaoiPDIy7P1p",
     "description": "Taburete plegable, práctico y fácil de transportar y guardar."
   },
   {
@@ -348,7 +356,7 @@ window.SETTO_CATALOG_ITEMS = [
     "label": "Sillas",
     "ref": "SIL-16",
     "name": "Taburete regulable",
-    "image": "https://lh3.googleusercontent.com/d/1DKaOhGW9Wh0pPXggJi4jg9Or_Tj3fD1Y",
+    "image": "https://lh3.googleusercontent.com/d/19-4s2Eahr7pmcLAtsirDxU28Mm_mSqhT",
     "description": "Taburete de altura regulable, adaptable a barras, mesas altas o zonas de trabajo."
   },
   {
@@ -356,7 +364,7 @@ window.SETTO_CATALOG_ITEMS = [
     "label": "Sillas",
     "ref": "SIL-17",
     "name": "Silla de oficina",
-    "image": "https://lh3.googleusercontent.com/d/1xoCUb1bhTyODhdLLJgsATCtPkCUZs5LV",
+    "image": "https://lh3.googleusercontent.com/d/1NKFdecQnm4glxiUbJydDhiYeyX_auNQE",
     "description": "Silla de oficina cómoda para puestos de trabajo, acreditaciones o recepción."
   },
   {
