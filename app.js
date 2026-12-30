@@ -4,10 +4,10 @@ function getCatalogItems() {
 
 function getCategoryLabel(category) {
   const labels = {
-    estructuras: 'Estructuras premium',
-    asientos: 'Asientos versátiles',
-    mobiliario: 'Mobiliario funcional',
-    ambiente: 'Soluciones de ambiente',
+    sillas: 'Sillas',
+    mesas: 'Mesas',
+    equipamiento: 'Equipamiento',
+    complementos: 'Complementos',
   };
 
   return labels[category] || 'Selección profesional';
@@ -21,21 +21,21 @@ function getProductHighlights(item) {
   ];
 
   const categoryHighlights = {
-    estructuras: [
-      'Ideal para cubrir zonas exteriores, recepciones y áreas de apoyo.',
-      'Solución estable y visualmente limpia para eventos con alto tránsito.',
-    ],
-    asientos: [
+    sillas: [
       'Pensado para configuraciones de alto volumen con una imagen uniforme.',
       'Perfecto para salas, terrazas, banquetes y formatos de presentación.',
     ],
-    mobiliario: [
+    mesas: [
       'Aporta estructura y funcionalidad a banquetes, zonas de trabajo y hospitality.',
       'Se integra con facilidad en montajes sobrios, cálidos o corporativos.',
     ],
-    ambiente: [
+    equipamiento: [
       'Diseñado para mejorar confort, sonido y experiencia de uso durante el evento.',
       'Complemento clave para exteriores, zonas de servicio y producciones completas.',
+    ],
+    complementos: [
+      'Completa la presentación de mesas, banquetes y celebraciones.',
+      'Combina cristalería y textiles para dar unidad al montaje.',
     ],
   };
 
@@ -187,7 +187,7 @@ function renderProductDetail() {
             <div><dt>Categoría</dt><dd>${item.label}</dd></div>
             <div><dt>Referencia</dt><dd>${item.ref}</dd></div>
             <div><dt>Estilo</dt><dd>${getCategoryLabel(item.category)}</dd></div>
-            <div><dt>Uso recomendado</dt><dd>${item.category === 'ambiente' ? 'Confort y soporte técnico' : 'Eventos y montajes profesionales'}</dd></div>
+            <div><dt>Uso recomendado</dt><dd>${item.category === 'equipamiento' ? 'Equipamiento y soporte técnico para eventos' : 'Eventos y montajes profesionales'}</dd></div>
           </dl>
         </article>
 
@@ -243,7 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- NUEVA LÓGICA PARA ASENTOS POR DEFECTO ---
   // 1. Buscamos el botón de asientos y todas las tarjetas creadas
-  const defaultButton = document.querySelector('[data-filter="asientos"]');
+  const defaultButton = document.querySelector('[data-filter="sillas"]');
   const cards = document.querySelectorAll('[data-category]');
 
   if (defaultButton && cards.length) {
@@ -253,7 +253,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 3. Ocultamos las tarjetas que no correspondan a "asientos"
     cards.forEach((card) => {
-      card.classList.toggle('hidden', card.dataset.category !== 'asientos');
+      card.classList.toggle('hidden', card.dataset.category !== 'sillas');
     });
   }
 });
